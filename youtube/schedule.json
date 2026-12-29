@@ -124,5 +124,65 @@
       "platonic solids",
       "geometry"
     ]
+  },
+  {
+    "file": "proof76_viviani.mp4",
+    "publish_at": "2027-01-03T09:00:00+05:30",
+    "title": "Pick Any Point. Which Total Is Smallest? 📍 #Shorts",
+    "description": "Add the 3 distances from a point to the sides of an equilateral triangle. Every point gives the same total: the height. Proof without words #76.\nComment what we should prove next!\n\n#shorts #math #maths #mathshorts #proofwithoutwords #visualmath #mathfacts #stem #geometry #viviani #triangle #mathtrick",
+    "tags": [
+      "math",
+      "maths",
+      "proof without words",
+      "visual math",
+      "math shorts",
+      "shorts",
+      "mathematics",
+      "stem",
+      "viviani theorem",
+      "equilateral triangle",
+      "geometry",
+      "math puzzle"
+    ]
+  },
+  {
+    "file": "proof77_varignon.mp4",
+    "publish_at": "2027-01-04T09:00:00+05:30",
+    "title": "Join the Middles of ANY 4 Corners. What Appears? 🔷 #Shorts",
+    "description": "Take any four corners and join the midpoints of the sides: you always get a parallelogram, even if the shape is dented or twisted. Proof without words #77.\nComment what we should prove next!\n\n#shorts #math #maths #mathshorts #proofwithoutwords #visualmath #mathfacts #stem #geometry #parallelogram #varignon #mathtrick",
+    "tags": [
+      "math",
+      "maths",
+      "proof without words",
+      "visual math",
+      "math shorts",
+      "shorts",
+      "mathematics",
+      "stem",
+      "varignon theorem",
+      "parallelogram",
+      "geometry",
+      "quadrilateral"
+    ]
+  },
+  {
+    "file": "proof78_arctan_sum.mp4",
+    "publish_at": "2027-01-05T09:00:00+05:30",
+    "title": "tan⁻¹1 + tan⁻¹2 + tan⁻¹3 = ? 🤔 #Shorts",
+    "description": "Three inverse tangents that are the angles of one triangle on a grid, so they add up to exactly 180°. Proof without words #78.\nComment what we should prove next!\n\n#shorts #math #maths #mathshorts #proofwithoutwords #visualmath #mathfacts #stem #trigonometry #geometry #arctan #mathtrick",
+    "tags": [
+      "math",
+      "maths",
+      "proof without words",
+      "visual math",
+      "math shorts",
+      "shorts",
+      "mathematics",
+      "stem",
+      "trigonometry",
+      "arctan",
+      "inverse tangent",
+      "geometry"
+    ]
   }
 ]
